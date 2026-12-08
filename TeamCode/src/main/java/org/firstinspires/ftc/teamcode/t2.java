@@ -23,7 +23,7 @@ public class t2 extends LinearOpMode {
         while (opModeIsActive()) {
 
             // Vitesse variable avec le trigger droit (0 à 1)
-            double variableSpeed = gamepad1.right_trigger;
+            double variableSpeed = gamepad1.left_trigger;
 
             // Vitesse max avant
             if (gamepad1.a) {
