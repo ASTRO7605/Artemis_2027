@@ -49,7 +49,7 @@ public class driveavecvissansfin extends LinearOpMode {
         armMotor.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
         armMotor.setDirection(DcMotorSimple.Direction.REVERSE);
 
-        // Initialisation du CRServo
+
         crServo = hardwareMap.get(CRServo.class, "crServo");
 
         parallelEncoder = frontLeftDrive;
